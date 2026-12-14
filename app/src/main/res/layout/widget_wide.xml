@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wide and short (a 4x1 strip): dots on the left, day/date and seconds dot on the right. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    style="@style/WidgetRoot"
+    android:paddingHorizontal="18dp"
+    android:paddingVertical="10dp">
+
+    <LinearLayout
+        android:id="@+id/content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/clock_image"
+            style="@style/WidgetDots"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1" />
+
+        <LinearLayout
+            android:layout_width="108dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <TextClock
+                android:id="@+id/date"
+                style="@style/WidgetDate"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:maxLines="2" />
+
+            <AnalogClock
+                android:id="@+id/seconds"
+                style="@style/WidgetSeconds"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_marginTop="6dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextClock
+        android:id="@+id/reveal"
+        style="@style/WidgetReveal" />
+</FrameLayout>

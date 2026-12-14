@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Small (about 2x2 and under): dots and the seconds dot; no room for the date. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    style="@style/WidgetRoot"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:id="@+id/content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/clock_image"
+            style="@style/WidgetDots"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <AnalogClock
+            android:id="@+id/seconds"
+            style="@style/WidgetSeconds"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginTop="6dp" />
+
+        <!-- Present so every layout has the same views; always hidden here -->
+        <TextClock
+            android:id="@+id/date"
+            style="@style/WidgetDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <TextClock
+        android:id="@+id/reveal"
+        style="@style/WidgetReveal" />
+</FrameLayout>

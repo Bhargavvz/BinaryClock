@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Light mode. The system_* colours come from the wallpaper (Material You),
+     so the widget recolours itself when the wallpaper or dark mode changes. -->
+<resources>
+    <color name="widget_bg">@android:color/system_accent2_50</color>
+    <color name="widget_fg">@android:color/system_accent1_600</color>
+    <color name="icon_bg">@android:color/system_accent2_100</color>
+    <color name="icon_fg">@android:color/system_accent1_700</color>
+</resources>

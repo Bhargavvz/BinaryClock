@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Root of every widget layout -->
+    <style name="WidgetRoot">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:background">@drawable/widget_bg</item>
+        <item name="android:clipToOutline">true</item>
+    </style>
+
+    <style name="WidgetDots">
+        <item name="android:contentDescription">@string/widget_name</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:src">@drawable/widget_preview</item>
+        <item name="android:tint">@color/widget_fg</item>
+    </style>
+
+    <style name="WidgetDate">
+        <item name="android:autoSizeMaxTextSize">18sp</item>
+        <item name="android:autoSizeMinTextSize">9sp</item>
+        <item name="android:autoSizeStepGranularity">1sp</item>
+        <item name="android:autoSizeTextType">uniform</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:format12Hour">EEEE, d MMM</item>
+        <item name="android:format24Hour">EEEE, d MMM</item>
+        <item name="android:gravity">center</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textColor">@color/widget_fg</item>
+    </style>
+
+    <!-- A small analog clock whose only visible part is the seconds dot -->
+    <style name="WidgetSeconds">
+        <item name="android:dial">@drawable/seconds_dial</item>
+        <item name="android:hand_hour">@drawable/clock_hand_none</item>
+        <item name="android:hand_minute">@drawable/clock_hand_none</item>
+        <item name="android:hand_second">@drawable/seconds_hand</item>
+        <item name="android:dialTint">@color/widget_fg</item>
+        <item name="android:hand_secondTint">@color/widget_fg</item>
+    </style>
+
+    <!-- Optional tap to reveal (off by default): the normal time, shown for 3 seconds -->
+    <style name="WidgetReveal">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:autoSizeMaxTextSize">200sp</item>
+        <item name="android:autoSizeMinTextSize">8sp</item>
+        <item name="android:autoSizeStepGranularity">1sp</item>
+        <item name="android:autoSizeTextType">uniform</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:format12Hour">h:mm a</item>
+        <item name="android:format24Hour">HH:mm</item>
+        <item name="android:gravity">center</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textColor">@color/widget_fg</item>
+        <item name="android:visibility">gone</item>
+    </style>
+</resources>
